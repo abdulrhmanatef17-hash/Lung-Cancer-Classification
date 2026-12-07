@@ -1,0 +1,33 @@
+Model: ResNet50 + SVM
+Kernel: rbf
+C: 10
+Gamma: scale
+Test Images: 2153
+Correct Predictions: 2035
+Incorrect Predictions: 118
+
+Accuracy: 94.52%
+Macro Precision: 94.53%
+Macro Recall: 94.61%
+Macro F1-Score: 94.50%
+Support Vectors: 3012
+SVM Model Size: 47.21 MiB
+SVM Inference Time: 4.7831 ms/image
+
+Timing excludes CNN feature extraction.
+
+Confusion Matrix:
+[[651  36  48]
+ [  0 702   0]
+ [ 32   2 682]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    lung_aca     0.9531    0.8857    0.9182       735
+      lung_n     0.9486    1.0000    0.9736       702
+    lung_scc     0.9342    0.9525    0.9433       716
+
+    accuracy                         0.9452      2153
+   macro avg     0.9453    0.9461    0.9450      2153
+weighted avg     0.9454    0.9452    0.9446      2153

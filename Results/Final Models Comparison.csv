@@ -1,0 +1,5 @@
+Model,Approach,Classifier,Feature Dimension,Validation Accuracy,Test Accuracy,Macro Precision,Macro Recall,Macro F1-Score,CNN Parameters,Trainable FC Parameters,Support Vectors,CNN Checkpoint Size MiB,SVM Size MiB,Total Model Size MiB,Classifier Training Time Minutes,Feature Extraction All Splits Minutes,SVM Training Workflow Minutes,Inference Time ms/image
+ResNet50 + FC,Deep Learning,Fully Connected,2048,94.8826,95.8198,96.0061,95.8958,95.8625,23514179,6147,0,90.0047,0.0000,90.0047,68.1533,0.0000,0.0000,5.5650
+ResNet50 + SVM,Deep Learning + Machine Learning,SVM,2048,91.7840,94.5193,94.5348,94.6076,94.5045,23508032,0,3012,90.0047,47.2149,137.2197,4.1771,4.4678,13.7247,11.2186
+GoogLeNet + FC,Deep Learning,Fully Connected,1024,94.0376,96.1914,96.3739,96.2637,96.2247,5602979,3075,0,21.5466,0.0000,21.5466,34.7255,0.0000,0.0000,3.6884
+GoogLeNet + SVM,Deep Learning + Machine Learning,SVM,1024,94.7418,97.4454,97.5247,97.4960,97.4670,5599904,0,2166,21.5466,17.0218,38.5684,1.1169,2.4873,3.3688,6.2639

@@ -1,0 +1,4 @@
+Actual / Predicted,lung_aca,lung_n,lung_scc
+lung_aca,666,2,67
+lung_n,2,700,0
+lung_scc,11,0,705

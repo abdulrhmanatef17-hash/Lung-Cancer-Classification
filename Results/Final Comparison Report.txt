@@ -1,0 +1,87 @@
+======================================================================
+LUNG CANCER CLASSIFICATION
+FINAL COMPARATIVE ANALYSIS
+======================================================================
+
+Dataset: LC25000 Lung Images
+Total Images: 14195
+Training Images: 9912
+Validation Images: 2130
+Test Images: 2153
+Number of Classes: 3
+
+===== MODEL RESULTS =====
+
+Model: ResNet50 + FC
+Approach: Deep Learning
+Classifier: Fully Connected
+Test Accuracy: 95.82%
+Macro Precision: 96.01%
+Macro Recall: 95.90%
+Macro F1-Score: 95.86%
+Total Model Size: 90.00 MiB
+Classifier Training Time: 68.15 min
+Inference Time: 5.5650 ms/image
+----------------------------------------------------------------------
+Model: ResNet50 + SVM
+Approach: Deep Learning + Machine Learning
+Classifier: SVM
+Test Accuracy: 94.52%
+Macro Precision: 94.53%
+Macro Recall: 94.61%
+Macro F1-Score: 94.50%
+Total Model Size: 137.22 MiB
+Classifier Training Time: 4.18 min
+Inference Time: 11.2186 ms/image
+----------------------------------------------------------------------
+Model: GoogLeNet + FC
+Approach: Deep Learning
+Classifier: Fully Connected
+Test Accuracy: 96.19%
+Macro Precision: 96.37%
+Macro Recall: 96.26%
+Macro F1-Score: 96.22%
+Total Model Size: 21.55 MiB
+Classifier Training Time: 34.73 min
+Inference Time: 3.6884 ms/image
+----------------------------------------------------------------------
+Model: GoogLeNet + SVM
+Approach: Deep Learning + Machine Learning
+Classifier: SVM
+Test Accuracy: 97.45%
+Macro Precision: 97.52%
+Macro Recall: 97.50%
+Macro F1-Score: 97.47%
+Total Model Size: 38.57 MiB
+Classifier Training Time: 1.12 min
+Inference Time: 6.2639 ms/image
+----------------------------------------------------------------------
+
+===== BEST PERFORMANCE =====
+
+Highest Accuracy: GoogLeNet + SVM
+Accuracy: 97.45%
+
+Highest F1-Score: GoogLeNet + SVM
+F1-Score: 97.47%
+
+Fastest Model: GoogLeNet + FC
+Inference Time: 3.6884 ms/image
+
+Smallest Model: GoogLeNet + FC
+Model Size: 21.55 MiB
+
+===== METHODOLOGY =====
+CNN backbones are frozen.
+SVM hyperparameters were selected using validation data.
+All models were evaluated on the same test dataset.
+Inference timing includes tensor transfer and classification.
+SVM inference includes CNN feature extraction and CPU classification.
+Timing excludes image loading, preprocessing and Grad-CAM.
+Model size represents actual stored checkpoint and classifier files.
+SVM feature extraction time includes all dataset splits.
+SVM workflow time includes hyperparameter selection and final training.
+Classifier training times and total workflow times are distinct measurements.
+Patient-independent evaluation has not been established.
+
+For academic research only.

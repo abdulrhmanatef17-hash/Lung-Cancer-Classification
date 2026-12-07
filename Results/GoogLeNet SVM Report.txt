@@ -1,0 +1,33 @@
+Model: GoogLeNet + SVM
+Kernel: rbf
+C: 10
+Gamma: 0.001
+Test Images: 2153
+Correct Predictions: 2098
+Incorrect Predictions: 55
+
+Accuracy: 97.45%
+Macro Precision: 97.52%
+Macro Recall: 97.50%
+Macro F1-Score: 97.47%
+Support Vectors: 2166
+SVM Model Size: 17.02 MiB
+SVM Inference Time: 1.3074 ms/image
+
+Timing excludes CNN feature extraction.
+
+Confusion Matrix:
+[[688   3  44]
+ [  0 702   0]
+ [  8   0 708]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    lung_aca     0.9885    0.9361    0.9616       735
+      lung_n     0.9957    1.0000    0.9979       702
+    lung_scc     0.9415    0.9888    0.9646       716
+
+    accuracy                         0.9745      2153
+   macro avg     0.9752    0.9750    0.9747      2153
+weighted avg     0.9752    0.9745    0.9744      2153

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset and generated data
+Dataset/
+Split Dataset/
+Duplicate Images/
+Extracted Features/
+
+# Large model files
+Saved Models/
+*.pth
+*.joblib
+
+# Sensitive files
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+.DS_Store
+Results/Grad CAM/
+Results/Predictions/

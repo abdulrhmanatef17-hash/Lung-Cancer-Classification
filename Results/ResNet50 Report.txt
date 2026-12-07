@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+    lung_aca     0.9736    0.9020    0.9364       735
+      lung_n     1.0000    0.9986    0.9993       702
+    lung_scc     0.9066    0.9763    0.9401       716
+
+    accuracy                         0.9582      2153
+   macro avg     0.9601    0.9590    0.9586      2153
+weighted avg     0.9599    0.9582    0.9582      2153
